@@ -2,6 +2,8 @@ package veiculos;
 
 public class Carro extends Veiculo {
 	
+	// ******* comentei aqui ******
+	
 	private int numPortas;
 	private int numPassageiros;
 	
